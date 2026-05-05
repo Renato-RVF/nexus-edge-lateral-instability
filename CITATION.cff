@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If this research packet helps your work, please cite it as a pre-validation research artifact."
+title: "Nexus Edge Research Packet: Deterministic Wearable Telemetry Hypothesis for Lateral Instability"
+authors:
+  - family-names: "Valente Ferreira"
+    given-names: "Renato"
+version: "0.1.0"
+date-released: "2026-05-05"

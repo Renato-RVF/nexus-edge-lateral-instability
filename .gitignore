@@ -1,0 +1,9 @@
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.apk
+__pycache__/
+.pytest_cache/
+
